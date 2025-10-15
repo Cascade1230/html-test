@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <title>PASS 인증</title>
+
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      main {
+        position: relative;
+        width: 400px;
+        height: 650px;
+        background-color: #fefefe;
+        border: 1px solid lightgray;
+      }
+
+      .header {
+        display: flex;
+        padding: 20px;
+        justify-content: space-between;
+      }
+
+      .article {
+        padding: 0px 20px 20px 20px;
+      }
+
+      .article > p {
+        font-size: 20px;
+      }
+
+      .header > img {
+        height: 30px;
+      }
+      .header > p {
+        font-size: 12px;
+        color: gray;
+        font-weight: bold;
+      }
+
+      .select-telecom {
+        height: 300px;
+        padding-bottom: 100px;
+      }
+
+      .select-telecom-wrap {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+      }
+
+      .select-telecom-wrap > div {
+        height: 100px;
+        width: 100px;
+        border: 1px solid lightgray;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin: 8px;
+      }
+
+      .select-telecom-wrap > a {
+        height: 100px;
+        width: 100px;
+        border: 2px solid lightgray;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin: 8px;
+        text-decoration: none;
+        color: black;
+        transition-duration: 0.3s;
+      }
+
+      .select-telecom-wrap > a:hover {
+        border: 2px solid #ff3c4b;
+      }
+
+      .select-telecom > p {
+        color: gray;
+        justify-self: flex-end;
+        font-size: 12px;
+      }
+
+      .cheap {
+      }
+
+      .footer {
+        position: absolute;
+        bottom: 0px;
+        height: 50px;
+        background-color: #efefef;
+        width: 100%;
+      }
+
+      .footer-wrap {
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .footer-wrap > p {
+        font-size: 10px;
+        color: gray;
+        margin-left: 10px;
+      }
+
+      .footer-wrap > img {
+        height: 24px;
+        margin-right: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLq764nMGm0eGhe-i_DPr3nX__wo0YNf5xqg&s"
+          alt=""
+        />
+        <p>
+          인증을 넘어 <br />
+          일상으로 PASS
+        </p>
+      </div>
+      <div class="article">
+        <p>
+          <strong>이용중인 통신사</strong>를 <br />
+          선택해 주세요
+        </p>
+        <div class="select-telecom">
+          <div class="select-telecom-wrap">
+            <a href="./page1.html"><strong>SKT</strong></a>
+            <a href="./page1.html"><strong>KT</strong></a>
+            <a href="./page1.html"><strong>LG U+</strong></a>
+            <a href="./page1.html" class="cheap">
+              <strong
+                >SKT <br />
+                알뜰폰</strong
+              >
+            </a>
+            <a href="./page1.html" class="cheap">
+              <strong
+                >KT <br />
+                알뜰폰</strong
+              >
+            </a>
+            <a href="./page1.html" class="cheap">
+              <strong
+                >LG U+ <br />
+                알뜰폰</strong
+              >
+            </a>
+          </div>
+          <p><i class="fa-solid fa-circle-info"></i>알뜰폰 사업자 확인</p>
+        </div>
+      </div>
+      <div class="footer">
+        <div class="footer-wrap">
+          <p>
+            이용약관 <strong>개인정보처리방침</strong> API 도입문의 <br />
+            VerSign 256-bit SSL 암호화 적용<br />
+          </p>
+          <img
+            src="https://daoift3qrrnil.cloudfront.net/company_groups/images/000/007/628/webp/%EB%93%9C%EB%A6%BC%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0.webp?1684487685"
+            alt=""
+          />
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
